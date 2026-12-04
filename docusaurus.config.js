@@ -12,7 +12,11 @@ const config = {
   url: 'https://www.studyu.health',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
   favicon: '/img/icon.png',
 
   // GitHub Pages Deployment
@@ -214,7 +218,7 @@ const config = {
         },
         {
           label: 'Legal Notice',
-          href: '/imprint',
+          to: '/imprint',
         },
         ],
       },

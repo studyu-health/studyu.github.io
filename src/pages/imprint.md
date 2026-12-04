@@ -6,22 +6,18 @@ hide_table_of_contents: true
 
 # Legal Notice
 
-### Persons responsible for content
+### Person responsible for content
 
-Dr. Stefan Konigorski
+Prof. Dr. Stefan Konigorski
 
-**Digital Health Cluster**  
-**Hasso Plattner Institute for Digital Engineering gGmbH**
-Prof.-Dr.-Helmert-Str. 2-3  
-14482 Potsdam
-Phone: +49 (0) 331 5509-4844  
-Fax: +49 (0) 331 5509-129  
-Email: stefan.konigorski@hpi.de
-Website: www.hpi.de  
-Authorized Representative Managing Directors: Prof. Dr. Tobias Friedrich, Prof. Dr. Ralf Herbrich,
-Dr. Marcus Kölling  
-Registry Office: Potsdam District Court  
-Register Number: HRB 12184
+**Department of Computational Precision Nutrition**\
+**German Institute of Human Nutrition Potsdam-Rehbruecke (DIfE)**\
+Arthur-Scheunert-Allee 114–116\
+14558 Nuthetal, Germany
+
+Phone: [+49 33200 88-2500](tel:+4933200882500)\
+Email: [stefan.konigorski@dife.de](mailto:stefan.konigorski@dife.de)\
+Website: [www.dife.de](https://www.dife.de/)
 
 ### Legal information
 
@@ -31,4 +27,4 @@ informative character without any guarantee being given for their correctness.
 
 ### Privacy Notice
 
-Please consult the privacy notice for further information.
+Please consult the [privacy notice](./privacy.md) for further information.
